@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>GreenSteps - Eco Tracker</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #e8f5e9;
+            margin: 0;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #2e7d32;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 400px;
+            margin: auto;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        button {
+            background-color: #4caf50;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #388e3c;
+        }
+
+        #points {
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🌱 GreenSteps</h1>
+    <p>Small Steps, Big Impact</p>
+
+    <div class="container">
+        <h2>Today's Eco Actions</h2>
+
+        <button onclick="addPoints()">♻ Recycled Today</button><br>
+        <button onclick="addPoints()">💡 Turned Off Lights</button><br>
+        <button onclick="addPoints()">🚲 Walked/Biked</button><br>
+
+        <div id="points">Points: 0</div>
+    </div>
+
+    <script>
+        let points = 0;
+
+        function addPoints() {
+            points++;
+            document.getElementById("points").innerText = "Points: " + points;
+        }
+    </script>
+
+</body>
+</html>
